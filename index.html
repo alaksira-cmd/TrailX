@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrailX - Blog de Senderismo Profesional</title>
+    <style>
+        /* Reset básico */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        
+        /* Variables de color */
+        :root {
+            --primary: #2E5D42;
+            --accent: #D35400;
+            --text-light: #F4F4F9;
+        }
+
+        /* Navbar */
+        nav {
+            background: rgba(46, 93, 66, 0.95);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo { color: var(--text-light); font-size: 1.5rem; font-weight: 800; letter-spacing: 1px; }
+        .nav-links a { color: var(--text-light); text-decoration: none; margin-left: 2rem; font-weight: 500; }
+        .cta-nav { background: var(--accent); padding: 0.5rem 1.2rem; border-radius: 4px; }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1551632811-561732d1e306?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 20px;
+        }
+
+        .hero-content { max-width: 800px; }
+        
+        h1 { font-size: 3.5rem; margin-bottom: 1rem; line-height: 1.1; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        p.subhead { font-size: 1.25rem; margin-bottom: 2.5rem; opacity: 0.9; }
+
+        /* Botones */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .btn-primary { background: var(--accent); color: white; margin-right: 15px; }
+        .btn-outline { border: 2px solid white; color: white; }
+        
+        .btn:hover { transform: translateY(-3px); }
+
+        /* Móvil */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .nav-links { display: none; } /* Simplificado para el ejemplo */
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">TrailX</div>
+        <div class="nav-links">
+            <a href="#">Rutas</a>
+            <a href="#">Equipo</a>
+            <a href="#">Guías</a>
+            <a href="#" class="cta-nav">Suscríbete</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Descubre el camino menos transitado</h1>
+            <p class="subhead">
+                Tu recurso definitivo para rutas épicas, análisis técnico de equipo y la cultura del senderismo.
+            </p>
+            <div class="hero-buttons">
+                <a href="#rutas" class="btn btn-primary">Ver Rutas Destacadas</a>
+                <a href="#guia" class="btn btn-outline">Soy Principiante</a>
+            </div>
+        </div>
+    </header>
+
+</body>
+</html>
